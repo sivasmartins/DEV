@@ -1,12 +1,8 @@
-\# Code Repository
+# Code Repository
 
+**Miscellaneous codes**
 
-
-\*\*Miscellaneous codes\*\*
-
-
-
-\## About
+## About
 
 Various code snippets in different programming languages.
 
