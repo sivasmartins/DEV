@@ -1,0 +1,205 @@
+object frmMain: TfrmMain
+  Left = 316
+  Height = 542
+  Top = 216
+  Width = 440
+  BorderIcons = [biSystemMenu, biMinimize]
+  BorderStyle = bsSingle
+  Caption = 'Captura Contadores'
+  ClientHeight = 542
+  ClientWidth = 440
+  Font.Color = clWindowText
+  Font.Height = -13
+  Font.Name = 'MS Sans Serif'
+  Menu = mmMain
+  OnClose = FormClose
+  OnCreate = FormCreate
+  Position = poDesktopCenter
+  LCLVersion = '3.4.0.0'
+  object lblEndereco: TLabel
+    Left = 16
+    Height = 16
+    Top = 8
+    Width = 65
+    Caption = 'Endereço: '
+    ParentColor = False
+  end
+  object lblCommunity: TLabel
+    Left = 240
+    Height = 16
+    Top = 8
+    Width = 69
+    Caption = 'Community:'
+    ParentColor = False
+  end
+  object lblOidcontador: TLabel
+    Left = 16
+    Height = 16
+    Top = 56
+    Width = 108
+    Caption = 'MIB OID contador:'
+    ParentColor = False
+  end
+  object Label5: TLabel
+    Left = 16
+    Height = 16
+    Top = 280
+    Width = 54
+    Caption = 'STRING:'
+    ParentColor = False
+  end
+  object edtEndereco: TEdit
+    Left = 16
+    Height = 24
+    Top = 24
+    Width = 201
+    Color = clInfoBk
+    TabOrder = 0
+    Text = '127.0.0.1'
+  end
+  object btnGet: TButton
+    Left = 360
+    Height = 25
+    Top = 264
+    Width = 60
+    Caption = 'Get'
+    TabOrder = 3
+    OnClick = btnGetClick
+  end
+  object edtCommunity: TEdit
+    Left = 241
+    Height = 24
+    Top = 24
+    Width = 178
+    Color = clInfoBk
+    TabOrder = 1
+    Text = 'public'
+  end
+  object edtOidContador: TEdit
+    Left = 16
+    Height = 24
+    Top = 72
+    Width = 403
+    Color = clInfoBk
+    TabOrder = 2
+    Text = '1.3.6.1.2.1.43.10.2.1.4.1.1'
+  end
+  object ssbarStatus: TStatusBar
+    Left = 0
+    Height = 23
+    Top = 519
+    Width = 440
+    Panels = <>
+    ParentColor = False
+  end
+  object mmValor: TMemo
+    Left = 15
+    Height = 176
+    Top = 304
+    Width = 404
+    Anchors = [akTop, akLeft, akRight, akBottom]
+    Font.CharSet = ANSI_CHARSET
+    Font.Color = clBlack
+    Font.Height = -16
+    Font.Name = 'Consolas'
+    Font.Pitch = fpFixed
+    Font.Quality = fqDraft
+    ParentFont = False
+    ReadOnly = True
+    ScrollBars = ssBoth
+    TabOrder = 5
+    WordWrap = False
+  end
+  object btnLimpar: TButton
+    Left = 296
+    Height = 25
+    Top = 264
+    Width = 60
+    Caption = 'Limpar'
+    TabOrder = 4
+    OnClick = btnLimparClick
+  end
+  object edtOidHostname: TEdit
+    Left = 16
+    Height = 24
+    Top = 120
+    Width = 403
+    Color = clInfoBk
+    TabOrder = 7
+    Text = '1.3.6.1.2.1.43.5.1.1.16.1'
+  end
+  object lblOidhostname: TLabel
+    Left = 16
+    Height = 16
+    Top = 100
+    Width = 114
+    Caption = 'MIB OID hostname:'
+    ParentColor = False
+  end
+  object lblOidserial: TLabel
+    Left = 16
+    Height = 16
+    Top = 152
+    Width = 90
+    Caption = 'MIB OID Serial:'
+    ParentColor = False
+  end
+  object edtOidSerial: TEdit
+    Left = 16
+    Height = 24
+    Top = 172
+    Width = 403
+    Color = clInfoBk
+    TabOrder = 8
+    Text = '1.3.6.1.2.1.43.5.1.1.17.1'
+  end
+  object lblOidmodelo: TLabel
+    Left = 16
+    Height = 16
+    Top = 200
+    Width = 101
+    Caption = 'MIB OID Modelo:'
+    ParentColor = False
+  end
+  object edtOidModelo: TEdit
+    Left = 16
+    Height = 24
+    Top = 220
+    Width = 403
+    Color = clInfoBk
+    TabOrder = 9
+    Text = '1.3.6.1.2.1.25.3.2.1.3.1'
+  end
+  object btnSalvar: TButton
+    Left = 359
+    Height = 25
+    Top = 488
+    Width = 60
+    Caption = 'Salvar'
+    TabOrder = 10
+    OnClick = btnSalvarClick
+  end
+  object mmMain: TMainMenu
+    Left = 88
+    Top = 256
+    object mmArquivo: TMenuItem
+      Caption = '&Arquivo'
+      object mmSair: TMenuItem
+        Caption = '&Sair'
+        OnClick = mmSairClick
+      end
+    end
+    object mmAjuda: TMenuItem
+      Caption = '&Ajuda'
+      object mmSobre: TMenuItem
+        Caption = '&Sobre'
+        OnClick = mmSobreClick
+      end
+    end
+  end
+  object sDlgDados: TSaveDialog
+    Filter = 'Texto .txt (*.txt)|*.txt|Todos os arquivos (*.*)|*.*'';'
+    Left = 144
+    Top = 256
+  end
+end

@@ -1,0 +1,78 @@
+object frmPrincipal: TfrmPrincipal
+  Left = 546
+  Height = 409
+  Top = 289
+  Width = 701
+  BorderIcons = [biSystemMenu, biMinimize]
+  BorderStyle = bsSingle
+  Caption = 'Rede Windows'
+  ClientHeight = 409
+  ClientWidth = 701
+  Menu = mmMain
+  LCLVersion = '3.4.0.0'
+  object btnGerar: TButton
+    Left = 544
+    Height = 25
+    Top = 376
+    Width = 75
+    Caption = '&Gerar'
+    TabOrder = 0
+    OnClick = btnGerarClick
+  end
+  object mmPrincipal: TMemo
+    Left = 0
+    Height = 368
+    Top = 0
+    Width = 701
+    Align = alTop
+    Font.CharSet = ANSI_CHARSET
+    Font.Name = 'Consolas'
+    Font.Pitch = fpFixed
+    Font.Quality = fqDraft
+    ParentFont = False
+    ReadOnly = True
+    ScrollBars = ssAutoVertical
+    TabOrder = 1
+  end
+  object ckbVisivel: TCheckBox
+    Left = 16
+    Height = 19
+    Top = 376
+    Width = 94
+    Caption = 'Sempre &Visível'
+    TabOrder = 2
+    OnChange = ckbVisivelChange
+  end
+  object btnSalvar: TButton
+    Left = 624
+    Height = 25
+    Top = 376
+    Width = 75
+    Caption = '&Salvar'
+    TabOrder = 3
+    OnClick = btnSalvarClick
+  end
+  object dlgSalvar: TSaveDialog
+    Filter = 'txt|*.txt'
+    Left = 16
+    Top = 8
+  end
+  object mmMain: TMainMenu
+    Left = 80
+    Top = 8
+    object mmArquivo: TMenuItem
+      Caption = '&Arquivo'
+      object mmSair: TMenuItem
+        Caption = '&Sair'
+        OnClick = mmSairClick
+      end
+    end
+    object mmAjuda: TMenuItem
+      Caption = '&Ajuda'
+      object mmSobre: TMenuItem
+        Caption = '&Sobre'
+        OnClick = mmSobreClick
+      end
+    end
+  end
+end
