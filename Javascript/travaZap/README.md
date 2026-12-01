@@ -5,7 +5,7 @@ Código para envio de texto automatizado para amigos/grupos no WhatsApp
 Trava Zap: Faroeste Caboclo
 
 ## Uso
-1) Abra o arquivo: [travaZapFaroesteCaboclo.js] (https://github.com/sivasmartins/Code/blob/main/Javascript/travaZap/travaZapFaroesteCaboclo.js).
+1) Abra o arquivo: [travaZapFaroesteCaboclo.js] (https://github.com/sivasmartins/DEV/blob/main/Javascript/travaZap/travaZapFaroesteCaboclo.js).
 
 3) Copie todo o código (CTRL+a -> CTRL+c).
 4) Abra o WhatsApp Web no navegador (testado com Chrome e Microsoft Edge).
